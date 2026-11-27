@@ -56,8 +56,8 @@ pip install -r requirements.txt
 ### 4. Настройка переменных окружения
 Создайте в корневой папке проекта файл .env и добавьте в него свои учетные данные:
 ```env
-'USER_EMAIL' = 'paramonov.maxim@vk.com'
-'USER_PASSWORD' = '13542Qwe'
+'USER_EMAIL' = 'your_email@example.com'
+'USER_PASSWORD' = 'your_password'
 ```
 
 Важно: файл .env добавлен в .gitignore и не попадет в репозиторий. Это защищает ваши данные от утечки.
